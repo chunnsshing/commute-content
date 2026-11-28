@@ -2726,5 +2726,28 @@
    "lat": 53.1175,
    "lon": 5.78416667
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Kranj - panorama 03.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AKranj_-_panorama_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Mihael Grmek",
+  "credit": "Own work",
+  "dateTaken": "2015-09-28 18:08:29",
+  "description": "Panoramic view of Kranj and Kamnik-Savinja alps from Šmarjetna gora",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kranj_-_panorama_03.jpg/1280px-Kranj_-_panorama_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 588,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kranj_-_panorama_03.jpg/500px-Kranj_-_panorama_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Kranj",
+   "url": "https://en.wikipedia.org/wiki/Kranj",
+   "extract": "Kranj (pronounced [ˈkɾàːn] , German: Krainburg) is the fourth-largest city in Slovenia and the largest urban center of the traditional region of Upper Carniola (northwestern Slovenia) and the Slovene Alps. It is located approximately 20 kilometres (12 miles) northwest of the national capital Ljubljana, acting as the seat of the City Municipality of Kranj.",
+   "lat": 46.23333333,
+   "lon": 14.36666667
+  }
  }
 ]
