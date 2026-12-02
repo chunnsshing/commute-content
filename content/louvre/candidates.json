@@ -2749,5 +2749,28 @@
    "lat": 46.23333333,
    "lon": 14.36666667
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Hadrian's Wall on Housesteads Crags - 06.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AHadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Benjamin Smith",
+  "credit": "Own work",
+  "dateTaken": "2026-07-16",
+  "description": "Haydon (Northumberland, England, UK) - Hadrian's Wall near Housesteads",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg/1280px-Hadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 854,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg/500px-Hadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Hadrian's Wall",
+   "url": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall",
+   "extract": "Hadrian's Wall is a former defensive fortification of the Roman province of Britannia, begun in AD 122 in the reign of the Emperor Hadrian. Running from Wallsend on the River Tyne in the east to Bowness-on-Solway in the west of what is now northern England, it was a stone wall (in its final version) with large ditches in front and behind, stretching across the whole width of the island. Soldiers were garrisoned along the line of the wall in large forts, smaller milecastles, and intervening turrets. In addition to the wall's defensive military role, its gates may have been customs posts.\nHadrian's Wall Path generally runs close along the wall. Almost all the standing masonry of the wall was removed in early modern times and used for local roads and farmhouses. None of it stands to its original height, but modern work has exposed much of the footings, and some segments display a few courses of modern masonry reconstruction. Many of the excavated forts on or near the wall are open to the public, and various nearby museums present its history. The largest Roman archaeological feature in Britain, it runs a total of 73 miles (117.5 kilometres). Regarded as a British cultural icon, Hadrian's Wall is one of Britain's major ancient tourist attractions. It was designated a UNESCO World Heritage Site in 1987. The turf-built Antonine Wall of AD 142 in what is now central Scotland, which briefly superseded Hadrian's Wall before being abandoned, was declared a World Heritage Site in 2008.\nHadrian's Wall lies entirely within England and has never formed the Anglo-Scottish border, though it is sometimes loosely or colloquially described as such.",
+   "lat": 55.01666667,
+   "lon": -2.28333333
+  }
  }
 ]
