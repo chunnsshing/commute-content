@@ -2795,5 +2795,51 @@
    "lat": 38.79388889,
    "lon": 15.21111111
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Shasta dam under construction new edit.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AShasta_dam_under_construction_new_edit.jpg",
+  "license": "Public domain",
+  "artist": "Russell Lee",
+  "credit": "This image  is available from the United States Library of Congress's Prints and Photographs division under the digital ID fsac.1a34236.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "dateTaken": "1942-06",
+  "description": "Shasta Dam under construction, California.",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Shasta_dam_under_construction_new_edit.jpg/1280px-Shasta_dam_under_construction_new_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 956,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Shasta_dam_under_construction_new_edit.jpg/500px-Shasta_dam_under_construction_new_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Shasta Dam",
+   "url": "https://en.wikipedia.org/wiki/Shasta_Dam",
+   "extract": "Shasta Dam (called Kennett Dam before its construction) is a concrete arch-gravity dam across the Sacramento River in Northern California in the United States. At 602 feet (183 m) high, it is the eighth-tallest dam in the United States. Located at the north end of the Sacramento Valley, Shasta Dam creates Shasta Lake for long-term water storage, flood control, hydroelectricity and protection against the intrusion of saline water. The largest reservoir in the state, Shasta Lake can hold about 4,500,000 acre-feet (5,600 GL).\nEnvisioned as early as 1919 as an effort to conserve, control, store, and distribute water to the Central Valley, California's main agricultural region, Shasta was first authorized in the 1930s as a state undertaking. However, bonds did not sell due to the onset of the Great Depression and Shasta was transferred to the federal Bureau of Reclamation as a public works project. Construction started in earnest in 1937 under the supervision of Chief Engineer Frank Crowe. During its building, the dam provided thousands of much-needed jobs; it was finished 26 months ahead of schedule in 1945. When completed, the dam was the second-tallest in the United States after Hoover, and was considered one of the greatest engineering feats of all time.\nEven before its dedication, Shasta Dam served an important role in World War II providing electricity to California factories, and still plays a vital part in the management of state water resources today. However, it has greatly changed the environment and ecology of the Sacramento River, and flooded sacred Native American tribal lands. In recent years, there has been debate over whether or not to raise the dam in order to allow for increased water storage and power generation. This would produce more low carbon electricity, but is opposed by tribes and fish advocates because of negative impacts from water diversions from river flows and impacts on endangered species.",
+   "lat": 40.71861111,
+   "lon": -122.41888889
+  }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Aguarales de Valpalmas, Zaragoza, España, 2015-01-06, DD 26.JPG",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AAguarales_de_Valpalmas%2C_Zaragoza%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_26.JPG",
+  "license": "CC BY-SA 4.0",
+  "artist": "Diego Delso",
+  "credit": "Own work",
+  "dateTaken": "2015-01-06 16:03:06",
+  "description": "Detail view of Los Aguarales de Valpalmas, a rare, fragile and dynamic geological phenomena located near Valpalmas, Zaragoza, Spain. The landscape is the result of water flows over fragile material in a process known as piping.",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Aguarales_de_Valpalmas%2C_Zaragoza%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_26.JPG/1280px-Aguarales_de_Valpalmas%2C_Zaragoza%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 749,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Aguarales_de_Valpalmas%2C_Zaragoza%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_26.JPG/500px-Aguarales_de_Valpalmas%2C_Zaragoza%2C_Espa%C3%B1a%2C_2015-01-06%2C_DD_26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Valpalmas",
+   "url": "https://en.wikipedia.org/wiki/Valpalmas",
+   "extract": "Valpalmas is a municipality located in the province of Zaragoza, Aragon, Spain. According to the 2004 census (INE), the municipality has a population of 168 inhabitants.",
+   "lat": 42.15,
+   "lon": -0.85
+  }
  }
 ]
