@@ -2841,5 +2841,74 @@
    "lat": 42.15,
    "lon": -0.85
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Helsinki July 2013-14.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AHelsinki_July_2013-14.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Alvesgaspar",
+  "credit": "Own work",
+  "dateTaken": "2013-07-02 10:26:33",
+  "description": "Green House in the University of Helsinki Botanical Garden (Palm House)",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Helsinki_July_2013-14.jpg/1280px-Helsinki_July_2013-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 488,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Helsinki_July_2013-14.jpg/500px-Helsinki_July_2013-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "University of Helsinki",
+   "url": "https://en.wikipedia.org/wiki/University_of_Helsinki",
+   "extract": "The University of Helsinki (Finnish: Helsingin yliopisto, HY; Swedish: Helsingfors universitet, HU) is a public university in Helsinki, Finland. The university traces its origins back to 1640 when it was established in Turku under the Swedish Empire. Following the Great Fire of Turku, the institution relocated to Helsinki in 1828 with backing from Tsar Alexander I. The University of Helsinki is the oldest and largest university in Finland and enrols over 30,000 students annually.",
+   "lat": 60.16944444,
+   "lon": 24.94861111
+  }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:San Carlos Sonora landscape.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3ASan_Carlos_Sonora_landscape.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Tomascastelazo",
+  "credit": "Own work",
+  "dateTaken": "2015-10-18 09:42:42",
+  "description": "Sonoran desert in San Carlos, Sonora, Mexico during the blooming season.",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/San_Carlos_Sonora_landscape.jpg/1280px-San_Carlos_Sonora_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 773,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/San_Carlos_Sonora_landscape.jpg/500px-San_Carlos_Sonora_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Sonora",
+   "url": "https://en.wikipedia.org/wiki/Sonora",
+   "extract": "Sonora (Spanish pronunciation: [soˈnoɾa] ), officially the Free and Sovereign State of Sonora, is one of the 31 states which, along with Mexico City, comprise the Federal Entities of Mexico. The state is divided into 72 municipalities. The capital and largest city is Hermosillo, located in the center of the state. Other large cities include Ciudad Obregón, Nogales, San Luis Río Colorado (both on the Mexico-United States border) and Navojoa.\nSonora is located in northwest Mexico, bordering the states of Chihuahua to the east, Baja California to the west (of the north portion) and Sinaloa to the southeast. It shares a border with the United States, adjacent to the U.S. states of Arizona to the north and New Mexico to the northeast. The southwest has a significant share of the coastline of the Gulf of California.\nSonora's natural geography is divided into three parts: the Sierra Madre Occidental in the east of the state; plains and rolling hills in the center; and the coast on the Gulf of California. It is primarily arid or semiarid deserts and grasslands, with only the highest elevations having sufficient rainfall to support other types of vegetation.\nSonora is home to eight indigenous peoples, including the Mayo, the O'odham, the Yaqui, and Seri. The state has been economically important for its agriculture, livestock (especially beef), and mining since the colonial period, and for its status as a border state since the Mexican–American War. With the Gadsden Purchase, Sonora lost more than a quarter of its territory. From the 20th century to the present, industry, tourism, and agribusiness have dominated the economy, attracting migration from other parts of Mexico.",
+   "lat": 29.64611111,
+   "lon": -110.86888889
+  }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:2018 - Château fort de Lourdes.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3A2018_-_Ch%C3%A2teau_fort_de_Lourdes.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Moahim",
+  "credit": "Own work",
+  "dateTaken": "2017-10-25 19:30:29",
+  "description": "The château fort de Lourdes, Hautes-Pyrénées département, France.",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2018_-_Ch%C3%A2teau_fort_de_Lourdes.jpg/1280px-2018_-_Ch%C3%A2teau_fort_de_Lourdes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 342,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2018_-_Ch%C3%A2teau_fort_de_Lourdes.jpg/500px-2018_-_Ch%C3%A2teau_fort_de_Lourdes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Château fort de Lourdes",
+   "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_fort_de_Lourdes",
+   "extract": "The château fort de Lourdes (Gascon: Castèth de Lorda) is a historic castle located in Lourdes in the Hautes-Pyrénées département of France. It is strategically placed at the entrance to the seven valleys of the Lavedan. Since 1933, it has been listed as a monument historique by the French Ministry of Culture.",
+   "lat": 43.09666667,
+   "lon": -0.04916667
+  }
  }
 ]
