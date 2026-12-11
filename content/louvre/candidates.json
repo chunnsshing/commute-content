@@ -2910,5 +2910,28 @@
    "lat": 43.09666667,
    "lon": -0.04916667
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:St Moritz Muottas.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3ASt_Moritz_Muottas.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Murdockcrc",
+  "credit": "Own work",
+  "dateTaken": "21 October 2010 (according to Exif data)",
+  "description": "View of St. Moritz and its lake, as seen from Muottas da Schlarigna, Grisons. Switzerland. On the left is Piz Nair (3056 m), to the right is Piz Saluver (3159 m)",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/St_Moritz_Muottas.jpg/1280px-St_Moritz_Muottas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 853,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/St_Moritz_Muottas.jpg/500px-St_Moritz_Muottas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "St. Moritz",
+   "url": "https://en.wikipedia.org/wiki/St._Moritz",
+   "extract": "St. Moritz is a municipality and a high Alpine resort town in the Engadine in Switzerland, at an elevation of about 1,800 metres (5,910 ft) above sea level. It is Upper Engadine's major town and a municipality in the administrative region of Maloja in the Swiss canton of the Grisons.\nSt. Moritz lies on the southern slopes of the Albula Alps below the Piz Nair (3,056 m or 10,026 ft), overlooking the flat and wide glaciated valley of the Upper Engadine and Lake St. Moritz. It hosted the Winter Olympics in 1928 and 1948.",
+   "lat": 46.49722222,
+   "lon": 9.83777778
+  }
  }
 ]
