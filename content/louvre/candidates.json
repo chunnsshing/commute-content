@@ -2933,5 +2933,28 @@
    "lat": 46.49722222,
    "lon": 9.83777778
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Palacio de Comunicaciones - 47.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3APalacio_de_Comunicaciones_-_47.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Carlos Delgado",
+  "credit": "Own work",
+  "dateTaken": "2 July 2014, 15:05:56",
+  "description": "Palace of Communications, Madrid, Spain.",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palacio_de_Comunicaciones_-_47.jpg/1280px-Palacio_de_Comunicaciones_-_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 639,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palacio_de_Comunicaciones_-_47.jpg/500px-Palacio_de_Comunicaciones_-_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Palacio de Cibeles",
+   "url": "https://en.wikipedia.org/wiki/Palacio_de_Cibeles",
+   "extract": "Cibeles Palace (Spanish: Palacio de Cibeles), formally known as Palacio de Comunicaciones (Palace of Communications) and Palacio de Telecomunicaciones (Palace of Telecommunications) until 2011, is a complex composed of two buildings with white facades and is located in one of the historical centres of Madrid, Spain. Formerly the city's main post office and telegraph and telephone headquarters, it is now occupied by City Council of Madrid, serving as the city hall, and the public cultural centre CentroCentro.\n\n",
+   "lat": 40.418906,
+   "lon": -3.692084
+  }
  }
 ]
