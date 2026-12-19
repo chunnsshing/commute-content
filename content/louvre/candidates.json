@@ -3140,5 +3140,28 @@
    "lat": 51.505,
    "lon": -0.08
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Clarendon Building, Oxford, England - May 2010.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AClarendon_Building%2C_Oxford%2C_England_-_May_2010.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Diliff",
+  "credit": "Own work",
+  "dateTaken": "2010-05-30",
+  "description": "A perspective corrected view of the South face of the Clarendon Building in Oxford, England.",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Clarendon_Building%2C_Oxford%2C_England_-_May_2010.jpg/1280px-Clarendon_Building%2C_Oxford%2C_England_-_May_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 676,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Clarendon_Building%2C_Oxford%2C_England_-_May_2010.jpg/500px-Clarendon_Building%2C_Oxford%2C_England_-_May_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Clarendon Building",
+   "url": "https://en.wikipedia.org/wiki/Clarendon_Building",
+   "extract": "The Clarendon Building is an early 18th-century neoclassical building of the University of Oxford. It is in Broad Street, Oxford, England, next to the Bodleian Library and the Sheldonian Theatre and near the centre of the city. It was built between 1711 and 1715 and is now a Grade I listed building.",
+   "lat": 51.7546,
+   "lon": -1.2546
+  }
  }
 ]
