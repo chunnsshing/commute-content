@@ -3163,5 +3163,28 @@
    "lat": 51.7546,
    "lon": -1.2546
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Strasbourg Lycée int pontonniers 01.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AStrasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Cayambe",
+  "credit": "Own work",
+  "dateTaken": "2010-08-07",
+  "description": "Strasbourg: Lycée international des pontonniers in the centre of the city. The building, which was erected in 1902, is listed as 'monument historique'.",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Strasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg/1280px-Strasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 1232,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Strasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg/500px-Strasbourg_Lyc%C3%A9e_int_pontonniers_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Neustadt, Strasbourg",
+   "url": "https://en.wikipedia.org/wiki/Neustadt,_Strasbourg",
+   "extract": "The Neustadt  (German for New Town) is a district of Strasbourg, Bas-Rhin, France. In 2017, the heart of the district was listed as a World Heritage Site by UNESCO, as an extension of the site including the older city centre (Grande Île) and Strasbourg Cathedral. The district is a unique example of city planning, merging the Haussmannian model with elements of German architecture and urban planning.\nAside from the Imperial Quarter of Metz, the Neustadt district of Strasbourg contains the most complete and best-preserved examples of urbanism under the German Empire. In Germany itself, the comparable districts of such cities often suffered the bombardment by Allied forces in the Second World War.",
+   "lat": 48.5872,
+   "lon": 7.7538
+  }
  }
 ]
