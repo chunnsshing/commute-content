@@ -3186,5 +3186,28 @@
    "lat": 48.5872,
    "lon": 7.7538
   }
+ },
+ {
+  "group": "place",
+  "commonsFile": "File:Hasfield Court Gloucestershire.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File%3AHasfield_Court_Gloucestershire.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Saffron Blaze",
+  "credit": "Own work",
+  "dateTaken": "2012-02-25",
+  "description": "Hasfield parish became the seat of the Pauncefootes of Pauncefoote Court in 1199 and remained in their hands until 1598. All that remains of the original manor house appears to be an ancient gateway with several blank escutcheons found near the parish church. However Hasfield Court, depicted here, is built on the same site and is in and of itself a heritage building being listed by English Heritage as a Grade II* building. The manor house changed hands several times and once belonged (1847-63) to the architect Thomas Fulljames. The house was then sold to and remains in the ownership of the Bak",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hasfield_Court_Gloucestershire.jpg/1280px-Hasfield_Court_Gloucestershire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 1280,
+   "height": 914,
+   "viewUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hasfield_Court_Gloucestershire.jpg/500px-Hasfield_Court_Gloucestershire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "article": {
+   "title": "Hasfield Court",
+   "url": "https://en.wikipedia.org/wiki/Hasfield_Court",
+   "extract": "Hasfield Court is a Grade II* listed building in Hasfield, Gloucestershire, England.\nHasfield Court was the site of a medieval manor house, the home of the Pauncefoot family from about 1200. It includes Tudor panelling with the initials of Richard (d. 1558) and Dorothy Pauncefoot (d. 1568).\nThe present house was rebuilt in the late 17th century by John Parker with minor alterations in the 18th and 19th centuries. From 1847 to 1863 the house was owned by the architect Thomas Fulljames and his family.\nThe house was then sold to and remains in the ownership of the Baker family. It was remodelled and refaced in 1863–65 by William Baker and his brother and successor the Reverend Ralph Bourne Baker and extended in 1888 by William Meath Baker. Edward Elgar was a friend of William Meath Baker and was a frequent visitor to the house; three of the Enigma Variations were based on members of the Baker family.",
+   "lat": 51.94544,
+   "lon": -2.25585
+  }
  }
 ]
